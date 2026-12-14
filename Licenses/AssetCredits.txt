@@ -1,0 +1,13 @@
+# ASSET_CREDITS — внешние ассеты, реально используемые в игре
+
+| Ассет | Автор | Источник | Лицензия | Папка в /Game/ExternalAssets | Где |
+|---|---|---|---|---|---|
+| Fountain | Poly by Google | https://poly.pizza/m/4KKY7CmNe_r | CC-BY 3.0 (нужна атрибуция) | Props/PolyPizza_Fantasy/SM_DreamFountain | Центр ротонды Dream Archive |
+| Crystal | iPoly3D | https://poly.pizza/m/wkuYn6x3UL | CC0 | Props/PolyPizza_Fantasy/SM_DreamCrystal | Над фонтаном; трофей Final Reward |
+| Crystal (cluster) | iPoly3D | https://poly.pizza/m/dxCmHfpqc5 | CC0 | Props/PolyPizza_Fantasy/SM_CrystalSmall | Музей, Menu, Reward |
+| Dungeon Remastered 1.0 (column, pillar, banner_thin_blue) | Kay Lousberg | https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0 | CC0 | Architecture/KayKit_Dungeon | Пьедесталы, колонны арены, баннеры, декор Main |
+| Halloween Bits 1.0 (dead trees, shrine, arch, pillar, gravestone, lantern, crypt) | Kay Lousberg | https://github.com/KayKit-Game-Assets/KayKit-Halloween-Bits-1.0 | CC0 | Environment/KayKit_Halloween | Nightmare, ниши музея, Menu/Reward |
+| Medieval Hexagon Pack 1.0 (clouds, trees, mountain_A) | Kay Lousberg | https://github.com/KayKit-Game-Assets/KayKit-Medieval-Hexagon-Pack-1.0 | CC0 | Nature/KayKit_Medieval | Облака, деревья, скальные основания островов |
+| PavingStones070, PaintedPlaster017, Marble012, Rock030, Bricks075A | ambientCG | https://ambientcg.com/view?id=PavingStones070 (и аналогично по ID) | CC0 | Textures/ambientCG | Фактуры материалов на всех 6 картах |
+
+License texts of the KayKit packs: see the `Licenses/` folder.

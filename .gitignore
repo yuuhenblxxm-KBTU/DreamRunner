@@ -1,0 +1,34 @@
+# Unreal generated
+Binaries/
+Build/
+DerivedDataCache/
+Intermediate/
+Saved/
+Plugins/**/Binaries/
+Plugins/**/Intermediate/
+
+# IDE and OS
+.vs/
+.idea/
+.vscode/
+*.sln
+*.suo
+*.VC.db
+*.opensdf
+*.opendb
+*.sdf
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Logs, temporary files, secrets
+*.log
+*.tmp
+*.bak
+.env
+
+# Local tooling
+.claude/
+.mcp.json
+ue-mcp.yml
+ue-mcp.local.yml
